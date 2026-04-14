@@ -45,6 +45,6 @@ Cross-reference with Boston property assessment data to see if complaint density
 Build a predictive model for response time based on complaint type, neighborhood, and season
 Track year-over-year trends by adding 2022 and 2023 data
 
-#About
+# About
 Built as part of a data analyst portfolio project. The goal was to demonstrate exploratory analysis, dashboard design, and the ability to extract actionable insights from real civic data.
 
