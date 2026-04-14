@@ -4,7 +4,7 @@ Analysis of 200K+ Boston 311 service requests to uncover complaint patterns, cit
 # Overview
 An end-to-end analysis of 200K+ service requests filed through Boston's 311 system in 2024. This project explores complaint patterns, city response times, and neighborhood-level trends to uncover how the City of Boston handles resident issues and where it falls short.
 
-# View the Interactive Dashboard on Tableau Public
+# https://public.tableau.com/app/profile/rakshan.gade/viz/Boston311ComplaintsAnalysis2024/Boston311CityComplaintsAnalysis-2024
 <img width="999" height="802" alt="Screenshot 2026-04-14 at 12 22 12 AM" src="https://github.com/user-attachments/assets/8ff4e74d-debb-49df-a667-2d653cde114e" />
 
 # Key Findings 
