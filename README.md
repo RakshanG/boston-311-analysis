@@ -9,9 +9,14 @@ An end-to-end analysis of 200K+ service requests filed through Boston's 311 syst
 
 # Key Findings 
 1.Parking enforcement dominates complaints, accounting for more requests than the next three categories combined — suggesting either a genuine enforcement gap or high resident sensitivity to parking issues.
+
 2.Complaint volume peaks in August–September and drops sharply into winter months. Summer heat drives more outdoor activity, more trash, and more visible infrastructure issues.
-Health-related complaints have the slowest response times. Lead and carbon monoxide cases average 60–80 days to resolve — significantly longer than routine issues like parking or street cleaning. This 3.raises questions about whether the city is adequately prioritizing public health hazards.
+Health-related complaints have the slowest response times. Lead and carbon monoxide cases average 60–80 days to resolve — significantly longer than routine issues like parking or street cleaning. This 
+
+3.raises questions about whether the city is adequately prioritizing public health hazards.
+
 4.Dorchester files the most complaints (35K+), followed by Roxbury and South Boston. However, Dorchester is also Boston's largest neighborhood by population — a per-capita analysis would better reflect true complaint intensity.
+
 5.Capital improvement projects take the longest to close at ~180 days average, which is expected given the scope of infrastructure work.
 
 # Data Source -
